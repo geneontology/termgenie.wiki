@@ -1,7 +1,7 @@
 #Welcome to the TermGenie wiki!
 
-Building TermGenie: MavenHowTo
+Building TermGenie: [Maven How To](MavenHowTo)
 
 Running TermGenie in Eclipse guide: RunTermGenieInEclipse
 
-General Description of TermGenie and its modules: TermGenieProjectOverview
+General Description of TermGenie and its modules: [Project Overview](TermGenieProjectOverview)
