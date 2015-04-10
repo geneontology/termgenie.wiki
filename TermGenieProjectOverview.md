@@ -63,7 +63,7 @@ Currently there are three modules:
  * *Commit-Core* Re-usable parts of the commit process, independent of the SCM implementation
  * ~~*CVS* Adapter for handling operations on a CVS repository.~~ (Support for CVS has been removed)
  * *SVN* Adapter for handling operations on a SVN repository
- * ~~*Git*~~ (work in progress)
+ * *Git* Adapter for handling operations on a Git (GitHub) repository
  * *GO* GeneOntology specific operations for a commit using a CVS or SVN repository
 
 ##6 - UserManagement
